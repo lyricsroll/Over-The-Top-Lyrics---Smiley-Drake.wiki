@@ -28,13 +28,13 @@ Might Make This Glizzy Go Pop (Bang)<br>
 The Crib Is Over The Top (It Is)<br>
 The Whip Is Over The Top (How?)<br>
 I Thought About Letting Her Go (I Did)<br>
-But I Was In Over The Top<br>
+But I Was In Over The Top<br><br>
 
 I Can't Be Pale In My Casket<br>
 Make Sure I Die With A Tan, It's Part Of The Brand<br>
 I Know That I Came With A Slide From Left To Right<br>
 But Now I Don't Wanna Dance<br>
-Cannot Depend On A Man<br>
+Cannot Depend On A Man<br><br>
 
 I Slide Her Some Bread In A Jam<br>
 That's Just Who I Am<br>
